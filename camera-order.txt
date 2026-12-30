@@ -1,0 +1,21 @@
+Event camera order notes
+
+LUCID order (based on the shopping list we discussed)
+- Triton2 EVS 0.9 MP event camera, Sony IMX636 (TRT009S-EC)
+- Amphenol 5 m M12 X-coded to RJ45 Cat6a cable (CAB-MR-5M-A)
+- Procet PoE injector with North American power cord
+- Triton2 tripod adapter (TRT-TR)
+
+Amazon US order
+- Manual Nikon F-mount 50 mm lens (exact model and aperture unconfirmed)
+- Short Cat6 RJ45 Ethernet patch cable (3 ft discussed)
+- Amazon Basics 60-inch lightweight tripod (B005KP473Q)
+
+Adapter to confirm
+- You mentioned already owning an adapter. The conversation did not specify
+  whether it was the USB-C Ethernet adapter or the Nikon F-to-C lens adapter.
+- The Nikon F lens needs a Nikon F-to-C lens adapter. The capture computer
+  needs the USB-C Ethernet adapter if it lacks a suitable Ethernet port.
+
+Connection
+Camera -> 5 m M12-to-RJ45 cable -> PoE injector -> short Cat6 cable -> computer
